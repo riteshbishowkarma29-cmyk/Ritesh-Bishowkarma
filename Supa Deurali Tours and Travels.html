@@ -1,0 +1,2590 @@
+<!DOCTYPE html>
+<!-- saved from url=(0036)file:///C:/Users/user/Desktop/r.html -->
+<html lang="en" class="translated-ltr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Supa Deurali Tours and Travels</title>
+
+
+    <!-- =================================================
+                         CSS
+    ================================================== -->
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, "Noto Sans Devanagari", sans-serif;
+            color: #17213c;
+            background: #fff;
+            line-height: 1.6;
+        }
+
+        img {
+            width: 100%;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+
+        /* ================= NAVBAR ================= */
+
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 9999;
+
+            min-height: 85px;
+
+            padding: 8px 5%;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            background: #fff;
+
+            box-shadow: 0 3px 20px rgba(0,0,0,.10);
+        }
+
+
+        .logo-box {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+
+        .logo-box img {
+            width: 65px;
+            height: 65px;
+            object-fit: contain;
+        }
+
+
+        .logo-text h1 {
+            color: #071b49;
+            font-size: 23px;
+            line-height: 1.2;
+        }
+
+
+        .logo-text h2 {
+            color: #d71920;
+            font-size: 13px;
+        }
+
+
+        .logo-text p {
+            color: #666;
+            font-size: 9px;
+        }
+
+
+        nav ul {
+            display: flex;
+            gap: 22px;
+            list-style: none;
+        }
+
+
+        nav a {
+            color: #071b49;
+            font-size: 14px;
+            font-weight: bold;
+            position: relative;
+            padding: 10px 0;
+        }
+
+
+        nav a:hover {
+            color: #d71920;
+        }
+
+
+        nav a::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+
+            width: 0;
+            height: 2px;
+
+            background: #d71920;
+
+            transition: .3s;
+        }
+
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+
+        .menu-btn {
+            display: none;
+
+            border: none;
+            background: transparent;
+
+            font-size: 28px;
+            cursor: pointer;
+
+            color: #071b49;
+        }
+
+
+
+        /* ================= COMMON ================= */
+
+        section {
+            scroll-margin-top: 85px;
+        }
+
+
+        .section-title {
+            text-align: center;
+            max-width: 800px;
+
+            margin: 0 auto 60px;
+        }
+
+
+        .section-title span {
+            color: #d71920;
+
+            font-weight: bold;
+            font-size: 14px;
+
+            letter-spacing: 1px;
+        }
+
+
+        .section-title h2 {
+            color: #071b49;
+
+            font-size: 40px;
+
+            margin: 8px 0;
+        }
+
+
+        .section-title p {
+            color: #777;
+        }
+
+
+        .btn {
+            display: inline-block;
+
+            padding: 13px 25px;
+
+            background: #d71920;
+            color: white;
+
+            border-radius: 7px;
+
+            font-weight: bold;
+
+            transition: .3s;
+        }
+
+
+        .btn:hover {
+            background: #071b49;
+            transform: translateY(-2px);
+        }
+
+
+
+        /* =================================================
+                            HOME
+        ================================================== */
+
+        #home {
+            position: relative;
+
+            min-height: calc(100vh - 85px);
+
+            display: flex;
+            align-items: center;
+
+            overflow: hidden;
+        }
+
+
+        .hero-image {
+            position: absolute;
+            inset: 0;
+        }
+
+
+        .hero-image img {
+            width: 100%;
+            height: 100%;
+
+            object-fit: cover;
+        }
+
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    rgba(255,255,255,.96),
+                    rgba(255,255,255,.65),
+                    rgba(255,255,255,.05)
+                );
+        }
+
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+
+            max-width: 650px;
+
+            margin-left: 7%;
+        }
+
+
+        .hero-small {
+            color: #d71920;
+            font-weight: bold;
+        }
+
+
+        .hero-content h1 {
+            color: #071b49;
+
+            font-size: 52px;
+
+            line-height: 1.25;
+
+            margin: 15px 0;
+        }
+
+
+        .hero-content h1 strong {
+            display: block;
+            color: #d71920;
+        }
+
+
+        .hero-content p {
+            color: #444;
+
+            font-size: 17px;
+
+            line-height: 1.8;
+
+            margin-bottom: 25px;
+        }
+
+
+        .hero-buttons {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+
+        .btn-white {
+            background: white;
+            color: #071b49;
+        }
+
+
+        .btn-white:hover {
+            background: #071b49;
+            color: white;
+        }
+
+
+
+        /* =================================================
+                            ABOUT
+        ================================================== */
+
+        #about {
+            padding: 100px 6%;
+            background: white;
+        }
+
+
+        .about-container {
+            max-width: 1250px;
+
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 60px;
+
+            align-items: center;
+        }
+
+
+        .about-image {
+            overflow: hidden;
+
+            border-radius: 15px;
+
+            box-shadow:
+                0 12px 35px rgba(0,0,0,.12);
+        }
+
+
+        .about-image img {
+            height: 430px;
+
+            object-fit: cover;
+
+            transition: .5s;
+        }
+
+
+        .about-image:hover img {
+            transform: scale(1.05);
+        }
+
+
+        .about-label {
+            color: #d71920;
+            font-weight: bold;
+        }
+
+
+        .about-content h2 {
+            color: #071b49;
+
+            font-size: 34px;
+
+            margin: 10px 0 18px;
+        }
+
+
+        .about-content p {
+            color: #555;
+
+            line-height: 2.0;
+
+            margin-bottom: 20px;
+        }
+
+
+        .about-points {
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 10px;
+
+            margin: 20px 0 25px;
+        }
+
+
+        .about-points div {
+            color: #071b49;
+            font-weight: bold;
+        }
+
+
+
+        /* =================================================
+                            SERVICES
+        ================================================== */
+
+        #services {
+            padding: 100px 6%;
+
+            background: #f7f9fc;
+        }
+
+
+        .service-container {
+            max-width: 1150px;
+
+            margin: 0 auto 90px;
+
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 60px;
+
+            align-items: center;
+        }
+
+
+        .service-container.reverse {
+            direction: rtl;
+        }
+
+
+        .service-container.reverse
+        .service-content {
+            direction: ltr;
+        }
+
+
+        .service-image {
+            overflow: hidden;
+
+            border-radius: 15px;
+
+            box-shadow:
+                0 10px 30px rgba(0,0,0,.12);
+        }
+
+
+        .service-image img {
+            height: 390px;
+
+            object-fit: cover;
+
+            transition: .5s;
+        }
+
+
+        .service-image:hover img {
+            transform: scale(1.05);
+        }
+
+
+        .service-number {
+            color: #d71920;
+
+            font-size: 18px;
+
+            font-weight: bold;
+        }
+
+
+        .service-content h2 {
+            color: #071b49;
+
+            font-size: 35px;
+
+            margin: 8px 0 18px;
+        }
+
+
+        .service-content p {
+            color: #555;
+
+            line-height: 1.9;
+
+            margin-bottom: 12px;
+        }
+
+
+        .service-content ul {
+            list-style: none;
+
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 10px;
+
+            margin: 20px 0;
+        }
+
+
+        .service-content li {
+            color: #071b49;
+
+            font-weight: bold;
+        }
+
+
+        .service-btn {
+            display: inline-block;
+
+            background: #d71920;
+
+            color: white;
+
+            padding: 12px 22px;
+
+            border-radius: 7px;
+
+            font-weight: bold;
+        }
+
+
+        .service-btn:hover {
+            background: #071b49;
+        }
+
+
+        /* SERVICE CARDS */
+
+        .service-cards {
+            max-width: 1150px;
+
+            margin: 20px auto 70px;
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(4,1fr);
+
+            gap: 20px;
+        }
+
+
+        .service-card {
+            background: white;
+
+            padding: 30px 20px;
+
+            text-align: center;
+
+            border-radius: 12px;
+
+            border: 1px solid #eee;
+
+            box-shadow:
+                0 5px 20px rgba(0,0,0,.07);
+
+            transition: .3s;
+        }
+
+
+        .service-card:hover {
+            transform: translateY(-8px);
+        }
+
+
+        .service-icon {
+            font-size: 45px;
+            margin-bottom: 10px;
+        }
+
+
+        .service-card h3 {
+            color: #071b49;
+            margin-bottom: 8px;
+        }
+
+
+        .service-card p {
+            color: #777;
+            font-size: 14px;
+        }
+
+
+        .service-cta {
+            max-width: 950px;
+
+            margin: auto;
+
+            padding: 50px 30px;
+
+            text-align: center;
+
+            background: #071b49;
+
+            color: white;
+
+            border-radius: 15px;
+        }
+
+
+        .service-cta h2 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+
+        .service-cta p {
+            color: #ddd;
+            margin-bottom: 25px;
+        }
+
+
+
+        /* =================================================
+                            ROUTES
+        ================================================== */
+
+        #routes {
+            padding: 100px 6%;
+        }
+
+
+        .route-grid {
+            max-width: 1100px;
+
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(4,1fr);
+
+            gap: 20px;
+        }
+
+
+        .route {
+            display: flex;
+
+            align-items: center;
+
+            gap: 15px;
+
+            padding: 22px;
+
+            background: white;
+
+            border: 1px solid #eee;
+
+            border-radius: 10px;
+
+            box-shadow:
+                0 4px 15px rgba(0,0,0,.05);
+
+            transition: .3s;
+        }
+
+
+        .route:hover {
+            transform: translateY(-6px);
+
+            border-color: #d71920;
+        }
+
+
+        .route span {
+            font-size: 30px;
+        }
+
+
+        .route h3 {
+            color: #071b49;
+        }
+
+
+        .route p {
+            color: #888;
+            font-size: 13px;
+        }
+
+
+
+        /* =================================================
+                            NEWS
+        ================================================== */
+
+        #news {
+            padding: 100px 6%;
+
+            background: #f7f9fc;
+        }
+
+
+        .news-list {
+            max-width: 950px;
+            margin: auto;
+        }
+
+
+        .news-card {
+            display: flex;
+
+            gap: 20px;
+
+            align-items: center;
+
+            padding: 28px;
+
+            margin-bottom: 20px;
+
+            background: white;
+
+            border-radius: 12px;
+
+            box-shadow:
+                0 5px 20px rgba(0,0,0,.06);
+        }
+
+
+        .news-icon {
+            font-size: 45px;
+        }
+
+
+        .news-date {
+            color: #d71920;
+
+            font-size: 13px;
+
+            font-weight: bold;
+        }
+
+
+        .news-card h3 {
+            color: #071b49;
+
+            margin: 5px 0;
+        }
+
+
+        .news-card p {
+            color: #666;
+        }
+
+
+
+        /* =================================================
+                            GALLERY
+        ================================================== */
+
+        #gallery {
+            padding: 100px 6%;
+        }
+
+
+        .gallery {
+            max-width: 1150px;
+
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(2,1fr);
+
+            gap: 25px;
+        }
+
+
+        .gallery-item {
+            position: relative;
+
+            overflow: hidden;
+
+            border-radius: 12px;
+        }
+
+
+        .gallery-item img {
+            height: 330px;
+
+            object-fit: cover;
+
+            transition: .5s;
+        }
+
+
+        .gallery-item:hover img {
+            transform: scale(1.06);
+        }
+
+
+        .gallery-caption {
+            position: absolute;
+
+            left: 0;
+            right: 0;
+            bottom: 0;
+
+            padding: 18px;
+
+            color: white;
+
+            font-weight: bold;
+
+            background:
+                linear-gradient(
+                    transparent,
+                    rgba(0,0,0,.75)
+                );
+        }
+
+
+
+        /* =================================================
+                            CONTACT
+        ================================================== */
+
+        #contact {
+            padding: 100px 6%;
+
+            background: #f7f9fc;
+        }
+
+
+        .contact-container {
+            max-width: 1100px;
+
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 35px;
+        }
+
+
+        .contact-info {
+            padding: 40px;
+
+            background: #071b49;
+
+            color: white;
+
+            border-radius: 15px;
+        }
+
+
+        .contact-info h2 {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+
+        .contact-intro {
+            color: #ccc;
+            margin-bottom: 30px;
+        }
+
+
+        .contact-item {
+            display: flex;
+
+            gap: 15px;
+
+            margin-bottom: 25px;
+        }
+
+
+        .contact-icon {
+            font-size: 30px;
+        }
+
+
+        .contact-item small {
+            display: block;
+            color: #bbb;
+        }
+
+
+        .contact-item strong {
+            display: block;
+
+            color: #ff5258;
+
+            font-size: 19px;
+        }
+
+
+        .contact-item p {
+            color: #ccc;
+        }
+
+
+        .whatsapp {
+            display: inline-block;
+
+            padding: 13px 20px;
+
+            background: #20b84b;
+
+            color: white;
+
+            border-radius: 7px;
+
+            font-weight: bold;
+        }
+
+
+        /* CONTACT FORM */
+
+        .contact-form {
+            padding: 35px;
+
+            background: white;
+
+            border-radius: 15px;
+
+            box-shadow:
+                0 5px 25px rgba(0,0,0,.07);
+        }
+
+
+        .contact-form h2 {
+            color: #071b49;
+
+            margin-bottom: 20px;
+        }
+
+
+        .contact-form input,
+        .contact-form textarea {
+
+            width: 100%;
+
+            padding: 14px;
+
+            margin-bottom: 15px;
+
+            border: 1px solid #ddd;
+
+            border-radius: 7px;
+
+            font-family: inherit;
+
+            outline: none;
+        }
+
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            border-color: #d71920;
+        }
+
+
+        .contact-form button {
+
+            width: 100%;
+
+            padding: 14px;
+
+            border: none;
+
+            border-radius: 7px;
+
+            background: #d71920;
+
+            color: white;
+
+            font-weight: bold;
+
+            font-size: 15px;
+
+            cursor: pointer;
+        }
+
+
+        .contact-form button:hover {
+            background: #071b49;
+        }
+
+
+
+        /* =================================================
+                            FOOTER
+        ================================================== */
+
+        footer {
+            background: #04112f;
+            color: white;
+        }
+
+
+        .footer-content {
+            max-width: 1100px;
+
+            margin: auto;
+
+            padding: 55px 6%;
+
+            display: grid;
+
+            grid-template-columns:
+                2fr 1fr 1fr;
+
+            gap: 40px;
+        }
+
+
+        .footer-content h2 {
+            margin-bottom: 8px;
+        }
+
+
+        .footer-content h3 {
+            margin-bottom: 15px;
+        }
+
+
+        .footer-content a {
+            display: block;
+
+            color: #ccc;
+
+            margin-bottom: 7px;
+        }
+
+
+        .footer-content a:hover {
+            color: #ff5258;
+        }
+
+
+        .footer-content p {
+            color: #ccc;
+            margin-bottom: 7px;
+        }
+
+
+        .footer-bottom {
+            padding: 18px;
+
+            text-align: center;
+
+            border-top:
+                1px solid rgba(255,255,255,.1);
+        }
+
+
+        .footer-bottom p {
+            color: #aaa;
+            font-size: 13px;
+        }
+
+
+
+        /* =================================================
+                        TABLET
+        ================================================== */
+
+        @media(max-width: 1000px) {
+
+            nav ul {
+                gap: 12px;
+            }
+
+            nav a {
+                font-size: 12px;
+            }
+
+            .hero-content h1 {
+                font-size: 42px;
+            }
+
+            .service-cards {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .route-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+        }
+
+
+
+        /* =================================================
+                        MOBILE
+        ================================================== */
+
+        @media(max-width: 800px) {
+
+            .navbar {
+                min-height: 75px;
+            }
+
+
+            .logo-box img {
+                width: 52px;
+                height: 52px;
+            }
+
+
+            .logo-text h1 {
+                font-size: 18px;
+            }
+
+
+            .logo-text h2 {
+                font-size: 10px;
+            }
+
+
+            .logo-text p {
+                display: none;
+            }
+
+
+            .menu-btn {
+                display: block;
+            }
+
+
+            nav ul {
+
+                display: none;
+
+                position: absolute;
+
+                top: 75px;
+
+                left: 0;
+
+                width: 100%;
+
+                padding: 20px;
+
+                background: white;
+
+                flex-direction: column;
+
+                gap: 15px;
+
+                box-shadow:
+                    0 8px 20px rgba(0,0,0,.12);
+            }
+
+
+            nav ul.show {
+                display: flex;
+            }
+
+
+            #home {
+                min-height: 650px;
+            }
+
+
+            .hero-content {
+                margin: 0 5%;
+            }
+
+
+            .hero-content h1 {
+                font-size: 35px;
+            }
+
+
+            .hero-content p {
+                font-size: 15px;
+            }
+
+
+            .about-container,
+            .service-container,
+            .contact-container {
+
+                grid-template-columns: 1fr;
+            }
+
+
+            .service-container.reverse {
+                direction: ltr;
+            }
+
+
+            .about-image img {
+                height: 300px;
+            }
+
+
+            .service-image img {
+                height: 300px;
+            }
+
+
+            .section-title h2 {
+                font-size: 32px;
+            }
+
+
+            .service-content h2 {
+                font-size: 29px;
+            }
+
+
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+
+
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+
+
+        /* =================================================
+                        SMALL MOBILE
+        ================================================== */
+
+        @media(max-width: 500px) {
+
+            #about,
+            #services,
+            #routes,
+            #news,
+            #gallery,
+            #contact {
+
+                padding:
+                    70px 5%;
+            }
+
+
+            .hero-content h1 {
+                font-size: 30px;
+            }
+
+
+            .section-title h2 {
+                font-size: 28px;
+            }
+
+
+            .about-points,
+            .service-content ul {
+
+                grid-template-columns: 1fr;
+            }
+
+
+            .service-cards,
+            .route-grid {
+
+                grid-template-columns: 1fr;
+            }
+
+
+            .news-card {
+                align-items: flex-start;
+                padding: 20px;
+            }
+
+
+            .contact-info,
+            .contact-form {
+                padding: 25px;
+            }
+
+        }
+
+    </style>
+
+<link type="text/css" rel="stylesheet" charset="UTF-8" href="./Supa Deurali Tours and Travels_files/m=el_main_css"></head>
+
+
+<body>
+
+
+<!-- =================================================
+                        NAVBAR
+================================================== -->
+
+<header class="navbar">
+
+
+    <div class="logo-box">
+
+        <!-- आफ्नो Logo यहाँ राख्नुहोस् -->
+
+        <img src="./Supa Deurali Tours and Travels_files/WhatsApp Image 2026-08-27 at 10.31.59 PM.jpeg" alt="Supa Deurali Logo">
+
+
+        <div class="logo-text">
+
+            <h1><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                Supa Deurali
+            </font></font></h1>
+
+            <h2><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                Tours and Travels Pvt. Ltd.
+            </font></font></h2>
+
+            <p><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                The journey is yours, all responsibility is ours!
+            </font></font></p>
+
+        </div>
+
+    </div>
+
+
+
+    <button class="menu-btn" onclick="toggleMenu()"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+
+        ☰
+
+    </font></font></button>
+
+
+
+    <nav>
+
+        <ul id="navMenu">
+
+            <li>
+                <a href="file:///C:/Users/user/Desktop/r.html#home"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                    Home page
+                </font></font></a>
+            </li>
+
+            <li>
+                <a href="file:///C:/Users/user/Desktop/r.html#about"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                    About us
+                </font></font></a>
+            </li>
+
+            <li>
+                <a href="file:///C:/Users/user/Desktop/r.html#services"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                    Our services
+                </font></font></a>
+            </li>
+
+            <li>
+                <a href="file:///C:/Users/user/Desktop/r.html#routes"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                    Routes
+                </font></font></a>
+            </li>
+
+            <li>
+                <a href="file:///C:/Users/user/Desktop/r.html#news"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                    News
+                </font></font></a>
+            </li>
+
+            <li>
+                <a href="file:///C:/Users/user/Desktop/r.html#gallery"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                    Gallery
+                </font></font></a>
+            </li>
+
+            <li>
+                <a href="file:///C:/Users/user/Desktop/r.html#contact"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                    Contact
+                </font></font></a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+
+
+<!-- =================================================
+                        HOME
+================================================== -->
+
+<section id="home">
+
+
+    <!-- आफ्नो मुख्य फोटो यहाँ राख्नुहोस् -->
+
+    <div class="hero-image">
+
+        <img src="./Supa Deurali Tours and Travels_files/hero.jpeg" alt="Tourist Bus">
+
+    </div>
+
+
+    <div class="hero-overlay"></div>
+
+
+    <div class="hero-content">
+
+        <span class="hero-small"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+
+            Safe Travel • Reliable Service
+
+        </font></font></span>
+
+
+        <h1><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+
+            Nepal-India journey
+
+            </font></font><strong><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                Now even easier!
+            </font></font></strong>
+
+        </h1>
+
+
+        <p><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+
+            Have a safe, comfortable and reliable trip with Supa Deurali Tours and Travels.
+
+        </font></font></p>
+
+
+        <div class="hero-buttons">
+
+            <a href="file:///C:/Users/user/Desktop/r.html#contact" class="btn"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+
+                Book today.
+
+            </font></font></a>
+
+
+            <a href="file:///C:/Users/user/Desktop/r.html#services" class="btn btn-white"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+
+                Our services
+
+            </font></font></a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================================
+                        ABOUT
+================================================== -->
+
+<section id="about">
+
+
+    <div class="section-title">
+
+        <span><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+            ABOUT US
+        </font></font></span>
+
+        <h2><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+            About us
+        </font></font></h2>
+
+        <p><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+            Your journey, our responsibility
+        </font></font></p>
+
+    </div>
+
+
+
+    <div class="about-container">
+
+
+        <div class="about-image">
+
+            <img src="./Supa Deurali Tours and Travels_files/WhatsApp Image 2026-08-27 at 11.28.23 PM.jpeg" alt="Supa Deurali Bus">
+
+        </div>
+
+
+
+        <div class="about-content">
+
+            <span class="about-label"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+
+                Supa Deurali Tours and Travels
+
+            </font></font></span>
+
+
+            <h2><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+
+                A safe and comfortable travel companion
+
+            </font></font></h2>
+
+
+            <p><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+
+                Supa Deurali Tours and Travels is a travel company that provides safe, comfortable, and reliable transportation services to travelers traveling between Nepal and India.
+
+            </font></font></p>
+
+
+            <p><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+
+                We have given top priority to passenger safety, punctuality, comfort, and customer satisfaction.
+
+            </font></font></p>
+
+
+            <p><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+
+                We constantly strive to make your journey comfortable and memorable with experienced drivers and support staff.
+
+            </font></font></p>
+
+
+            <div class="about-points">
+
+                <div><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                    ✓ Safe travels
+                </font></font></div>
+
+                <div><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                    ✓ Experienced driver
+                </font></font></div>
+
+                <div><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                    ✓ Comfortable bus
+                </font></font></div>
+
+                <div><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                    ✓ Reliable service
+                </font></font></div>
+
+            </div>
+            <div class="about-content">
+
+    <span class="about-label"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+        SUPERFAST RAILWAY POWERS
+    </font></font></span>
+
+    <h2><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+        Superfast Railway Powers
+    </font></font></h2>
+
+    <p><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+        Superfast Railway Powers is a reliable transportation service operated with the aim of providing a fast, safe and comfortable travel experience to passengers.
+    </font></font></p>
+
+    <p><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+        We strive to provide excellent service through modern services, experienced staff, and organized travel, prioritizing the time, safety, and convenience of passengers.
+    </font></font></p>
+
+    <p><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+        We have been providing easy ticket booking, regular travel, and necessary passenger assistance to passengers traveling to various destinations in Nepal and India.
+    </font></font></p>
+
+    <div class="about-points">
+
+        <div><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+            ✓ Superfast travel
+        </font></font></div>
+
+        <div><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+            ✓ Safe travels
+        </font></font></div>
+
+        <div><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+            ✓ Comfortable service
+        </font></font></div>
+
+        <div><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+            ✓ Reliable booking
+        </font></font></div>
+
+    </div>
+
+    <a href="file:///C:/Users/user/Desktop/r.html#contact" class="btn"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+        Contact for more information.
+    </font></font></a>
+
+</div>
+
+
+            <a href="file:///C:/Users/user/Desktop/r.html#contact" class="btn"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+
+                Contact us
+
+            </font></font></a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================================
+                        SERVICES
+================================================== -->
+
+<section id="services">
+
+
+    <div class="section-title">
+
+        <span><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+            OUR SERVICES
+        </font></font></span>
+
+        <h2><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+            Our services
+        </font></font></h2>
+
+        <p>
+
+            तपाईंको यात्रालाई सुरक्षित,
+            आरामदायी र सहज बनाउन
+            हामी विभिन्न सेवा प्रदान गर्दछौँ।
+
+        </p>
+
+    </div>
+
+
+
+    <!-- SERVICE 01 -->
+
+    <div class="service-container">
+
+
+        <div class="service-image">
+
+            <img src="./Supa Deurali Tours and Travels_files/WhatsApp Image 2026-08-28 at 8.24.27 AM.jpeg" alt="Tourist Bus Service">
+
+        </div>
+
+
+        <div class="service-content">
+
+            <span class="service-number">
+                01
+            </span>
+
+
+            <h2>
+                पर्यटक बस सेवा
+            </h2>
+
+
+            <p>
+
+                नेपाल–भारत यात्राका लागि
+                सुरक्षित र आरामदायी पर्यटक
+                बस सेवा उपलब्ध गराउँदै आएका छौँ।
+
+            </p>
+
+
+            <p>
+
+                लामो दूरीको यात्रालाई सहज बनाउन
+                आरामदायी सिट, अनुभवी चालक तथा
+                यात्रुको आवश्यकतालाई ध्यानमा राखी
+                सेवा सञ्चालन गरिन्छ।
+
+            </p>
+
+
+            <ul>
+
+                <li>✓ आरामदायी बस</li>
+
+                <li>✓ अनुभवी चालक</li>
+
+                <li>✓ सुरक्षित यात्रा</li>
+
+                <li>✓ नियमित सेवा</li>
+
+            </ul>
+
+
+            <a href="file:///C:/Users/user/Desktop/r.html#contact" class="service-btn">
+
+                सेवा बुक गर्नुहोस्
+
+            </a>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- SERVICE 02 -->
+
+    <div class="service-container reverse">
+
+
+        <div class="service-image">
+
+            <img src="./Supa Deurali Tours and Travels_files/supadeurali.jpeg" alt="Ticket Booking">
+
+        </div>
+
+
+        <div class="service-content">
+
+            <span class="service-number">
+                02
+            </span>
+
+
+            <h2>
+                टिकट बुकिङ सेवा
+            </h2>
+
+
+            <p>
+
+                यात्रुहरूले फोन वा WhatsApp
+                मार्फत आफ्नो टिकट तथा सिट
+                सजिलै बुक गर्न सक्नुहुन्छ।
+
+            </p>
+
+
+            <p>
+
+                यात्रा मिति, गन्तव्य र यात्रु
+                संख्या अनुसार आवश्यक जानकारी
+                उपलब्ध गराउन हाम्रो कर्मचारीहरू
+                तयार छन्।
+
+            </p>
+
+
+            <ul>
+
+                <li>✓ सजिलो टिकट बुकिङ</li>
+
+                <li>✓ Phone Booking</li>
+
+                <li>✓ WhatsApp Booking</li>
+
+                <li>✓ सिट जानकारी</li>
+
+            </ul>
+
+
+            <a href="file:///C:/Users/user/Desktop/r.html#contact" class="service-btn">
+
+                टिकट बुक गर्नुहोस्
+
+            </a>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- SERVICE 03 -->
+
+    <div class="service-container">
+
+
+        <div class="service-image">
+
+            <img src="./Supa Deurali Tours and Travels_files/WhatsApp Image 2026-08-28 at 8.28.55 AM.jpeg" alt="Nepal India Travel">
+
+        </div>
+
+
+        <div class="service-content">
+
+            <span class="service-number">
+                03
+            </span>
+
+
+            <h2>
+                नेपाल–भारत यात्रा सेवा
+            </h2>
+
+
+            <p>
+
+                नेपालबाट भारतका विभिन्न
+                प्रमुख शहर तथा गन्तव्यहरूमा
+                हाम्रो यात्रा सेवा उपलब्ध छ।
+
+            </p>
+
+
+            <p>
+
+                यात्राको समयमा तपाईंलाई
+                आवश्यक पर्ने जानकारी तथा
+                सहयोग प्रदान गर्नु हाम्रो
+                प्राथमिकता हो।
+
+            </p>
+
+
+            <ul>
+
+                <li>✓ नेपालबाट भारत यात्रा</li>
+
+                <li>✓ प्रमुख शहरहरू</li>
+
+                <li>✓ नियमित यात्रा</li>
+
+                <li>✓ यात्रु सहयोग</li>
+
+            </ul>
+
+
+            <a href="file:///C:/Users/user/Desktop/r.html#routes" class="service-btn">
+
+                रुटहरू हेर्नुहोस्
+
+            </a>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- SMALL SERVICES -->
+
+    <div class="service-cards">
+
+
+        <div class="service-card">
+
+            <div class="service-icon">
+                🛡️
+            </div>
+
+            <h3>
+                सुरक्षित यात्रा
+            </h3>
+
+            <p>
+                यात्रुहरूको सुरक्षालाई
+                हामी सधैं पहिलो प्राथमिकता
+                दिन्छौँ।
+            </p>
+
+        </div>
+
+
+
+        <div class="service-card">
+
+            <div class="service-icon">
+                💺
+            </div>
+
+            <h3>
+                आरामदायी यात्रा
+            </h3>
+
+            <p>
+                लामो यात्राका लागि
+                आरामदायी तथा सुविधाजनक
+                यात्रा अनुभव।
+            </p>
+
+        </div>
+
+
+
+        <div class="service-card">
+
+            <div class="service-icon">
+                👨‍✈️
+            </div>
+
+            <h3>
+                अनुभवी चालक
+            </h3>
+
+            <p>
+                अनुभवी तथा जिम्मेवार
+                चालकहरूको साथमा यात्रा।
+            </p>
+
+        </div>
+
+
+
+        <div class="service-card">
+
+            <div class="service-icon">
+                📞
+            </div>
+
+            <h3>
+                ग्राहक सहायता
+            </h3>
+
+            <p>
+                यात्रा तथा बुकिङसम्बन्धी
+                जानकारीका लागि हामीसँग
+                सम्पर्क गर्नुहोस्।
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="service-cta">
+
+        <h2>
+            आफ्नो यात्रा आजै बुक गर्नुहोस्
+        </h2>
+
+        <p>
+
+            सुरक्षित र आरामदायी यात्राका लागि
+            सुपा देउराली टुर्स एण्ड ट्राभल्स रोज्नुहोस्।
+
+        </p>
+
+
+        <a href="file:///C:/Users/user/Desktop/r.html#contact" class="btn">
+
+            अहिले सम्पर्क गर्नुहोस्
+
+        </a>
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================================
+                        ROUTES
+================================================== -->
+
+<section id="routes">
+
+
+    <div class="section-title">
+
+        <span>
+            OUR ROUTES
+        </span>
+
+        <h2>
+            हाम्रा रुटहरू
+        </h2>
+
+        <p>
+            नेपाल–भारतका प्रमुख गन्तव्यहरू
+        </p>
+
+    </div>
+
+
+
+    <div class="route-grid">
+
+
+        <div class="route">
+
+            <span>📍</span>
+
+            <div>
+                <h3>लुधियाना</h3>
+                <p>भारत</p>
+            </div>
+
+        </div>
+
+
+        <div class="route">
+
+            <span>📍</span>
+
+            <div>
+                <h3>जालन्धर</h3>
+                <p>भारत</p>
+            </div>
+
+        </div>
+
+
+        <div class="route">
+
+            <span>📍</span>
+
+            <div>
+                <h3>चण्डीगढ</h3>
+                <p>भारत</p>
+            </div>
+
+        </div>
+
+
+        <div class="route">
+
+            <span>📍</span>
+
+            <div>
+                <h3>फगवाडा</h3>
+                <p>भारत</p>
+            </div>
+
+        </div>
+
+
+        <div class="route">
+
+            <span>📍</span>
+
+            <div>
+                <h3>खन्ना</h3>
+                <p>भारत</p>
+            </div>
+
+        </div>
+
+
+        <div class="route">
+
+            <span>📍</span>
+
+            <div>
+                <h3>अम्बाला</h3>
+                <p>भारत</p>
+            </div>
+
+        </div>
+
+
+        <div class="route">
+
+            <span>📍</span>
+
+            <div>
+                <h3>करनाल</h3>
+                <p>भारत</p>
+            </div>
+
+        </div>
+
+
+        <div class="route">
+
+            <span>📍</span>
+
+            <div>
+                <h3>पानीपत</h3>
+                <p>भारत</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================================
+                        NEWS
+================================================== -->
+
+<section id="news">
+
+
+    <div class="section-title">
+
+        <span>
+            NEWS &amp; UPDATE
+        </span>
+
+        <h2>
+            समाचार तथा सूचना
+        </h2>
+
+        <p>
+            हाम्रो नयाँ जानकारी तथा अपडेटहरू
+        </p>
+
+    </div>
+
+
+
+    <div class="news-list">
+
+
+        <div class="news-card">
+
+            <div class="news-icon">
+                📢
+            </div>
+
+            <div>
+
+                <span class="news-date"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                    Important notice
+                </font></font></span>
+
+                <h3><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                    Nepal-India regular bus service
+                </font></font></h3>
+
+                <p><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+
+                    Our regular travel service is available from Nepal to various major cities in India.
+
+                </font></font></p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="news-card">
+
+            <div class="news-icon"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                🚌
+            </font></font></div>
+
+            <div>
+
+                <span class="news-date"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                    Booking Update
+                </font></font></span>
+
+                <h3><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                    Booking information
+                </font></font></h3>
+
+                <p><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+
+                    Contact us to secure your seat before traveling.
+
+                </font></font></p>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================================
+                        GALLERY
+================================================== -->
+
+<section id="gallery">
+
+
+    <div class="section-title">
+
+        <span><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+            OUR GALLERY
+        </font></font></span>
+
+        <h2><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+            Gallery
+        </font></font></h2>
+
+        <p><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+            Glimpses of our journey and bus
+        </font></font></p>
+
+    </div>
+
+
+
+    <div class="gallery">
+
+
+        <div class="gallery-item">
+
+            <img src="./Supa Deurali Tours and Travels_files/hero.jpeg" alt="Bus Photo">
+
+            <div class="gallery-caption"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                Our bus service
+            </font></font></div>
+
+        </div>
+
+
+
+        <div class="gallery-item">
+
+            <img src="./Supa Deurali Tours and Travels_files/supa.jpeg" alt="Bus Photo">
+
+            <div class="gallery-caption"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                A comfortable journey
+            </font></font></div>
+
+        </div>
+
+
+
+        <div class="gallery-item">
+
+            <img src="./Supa Deurali Tours and Travels_files/WhatsApp Image 2026-08-27 at 9.56.30 PM.jpeg" alt="Bus Photo">
+
+            <div class="gallery-caption"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                Nepal-India journey
+            </font></font></div>
+
+        </div>
+
+
+
+        <div class="gallery-item">
+
+            <img src="./Supa Deurali Tours and Travels_files/WhatsApp Image 2026-08-27 at 7.30.33 PM.jpeg" alt="Bus Photo">
+
+            <div class="gallery-caption"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                Safe travels
+            </font></font></div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================================
+                        CONTACT
+================================================== -->
+
+<section id="contact">
+
+
+    <div class="section-title">
+
+        <span><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+            CONTACT US
+        </font></font></span>
+
+        <h2><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+            Contact
+        </font></font></h2>
+
+        <p><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+            Book your trip today.
+        </font></font></p>
+
+    </div>
+
+
+
+    <div class="contact-container">
+
+
+        <!-- CONTACT INFO -->
+
+        <div class="contact-info">
+
+            <h2><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                Booking and information
+            </font></font></h2>
+
+
+            <p class="contact-intro"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+
+                Contact us for ticket bookings, routes, and travel information.
+
+            </font></font></p>
+
+
+
+            <div class="contact-item">
+
+                <div class="contact-icon"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                    🇮🇳
+                </font></font></div>
+
+                <div>
+
+                    <small><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                        India
+                    </font></font></small>
+
+                    <strong><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                        +91 98159 14527
+                    </font></font></strong>
+
+                    <p><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                        Arjun Bishowkarma
+                    </font></font></p>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="contact-item">
+
+                <div class="contact-icon"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                    🇳🇵
+                </font></font></div>
+
+                <div>
+
+                    <small><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                        Nepal
+                    </font></font></small>
+
+                    <strong><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                        9816428111
+                    </font></font></strong>
+
+                </div>
+
+            </div>
+
+
+
+            <a href="https://wa.me/919815914527" target="_blank" class="whatsapp"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+
+                💬 Contact on WhatsApp
+
+            </font></font></a>
+
+        </div>
+
+
+
+        <!-- CONTACT FORM -->
+
+        <form class="contact-form" onsubmit="sendMessage(event)">
+
+            <h2><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                Send us a message.
+            </font></font></h2>
+
+
+            <input type="text" id="name" placeholder="Your name" required="">
+
+
+            <input type="tel" id="phone" placeholder="Phone number" required="">
+
+
+            <input type="text" id="destination" placeholder="Destination">
+
+
+            <input type="date" id="date">
+
+
+            <textarea id="message" rows="5" placeholder="Your message" required=""></textarea>
+
+
+            <button type="submit"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+
+                Send via WhatsApp
+
+            </font></font></button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================================
+                        FOOTER
+================================================== -->
+
+<footer>
+
+
+    <div class="footer-content">
+
+
+        <div>
+
+            <h2><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                Supa Deurali
+            </font></font></h2>
+
+            <p><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                Tours and Travels Pvt. Ltd.
+            </font></font></p>
+
+            <p><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                The journey is yours, all responsibility is ours!
+            </font></font></p>
+
+        </div>
+
+
+        <div>
+
+            <h3><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                Quick Links
+            </font></font></h3>
+
+            <a href="file:///C:/Users/user/Desktop/r.html#home"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                Home
+            </font></font></a>
+
+            <a href="file:///C:/Users/user/Desktop/r.html#about"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                About Us
+            </font></font></a>
+
+            <a href="file:///C:/Users/user/Desktop/r.html#services"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                Services
+            </font></font></a>
+
+            <a href="file:///C:/Users/user/Desktop/r.html#routes"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                Routes
+            </font></font></a>
+
+            <a href="file:///C:/Users/user/Desktop/r.html#contact"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                Contact
+            </font></font></a>
+
+        </div>
+
+
+        <div>
+
+            <h3><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                Contact
+            </font></font></h3>
+
+            <p><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                🇳🇵 9816428111
+            </font></font></p>
+
+            <p><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+                🇮🇳 +91 98159 14527
+            </font></font></p>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+
+            © 2026 Supa Deurali Tours and Travels. All Rights Reserved.
+
+        </font></font></p>
+
+    </div>
+
+</footer>
+
+
+
+<!-- =================================================
+                    JAVASCRIPT
+================================================== -->
+
+<script>
+
+
+/* MOBILE MENU */
+
+function toggleMenu() {
+
+    const menu =
+        document.getElementById("navMenu");
+
+    menu.classList.toggle("show");
+
+}
+
+
+
+/* MOBILE MENU CLOSE */
+
+document
+    .querySelectorAll("nav a")
+    .forEach(function(link) {
+
+        link.addEventListener(
+            "click",
+            function() {
+
+                document
+                    .getElementById("navMenu")
+                    .classList.remove("show");
+
+            }
+        );
+
+    });
+
+
+
+/* CONTACT FORM → WHATSAPP */
+
+function sendMessage(event) {
+
+    event.preventDefault();
+
+
+    const name =
+        document.getElementById("name").value;
+
+
+    const phone =
+        document.getElementById("phone").value;
+
+
+    const destination =
+        document.getElementById("destination").value;
+
+
+    const date =
+        document.getElementById("date").value;
+
+
+    const message =
+        document.getElementById("message").value;
+
+
+    const text =
+
+        "नमस्कार सुपा देउराली टुर्स एण्ड ट्राभल्स,%0A%0A" +
+
+        "नाम: " + name + "%0A" +
+
+        "फोन: " + phone + "%0A" +
+
+        "गन्तव्य: " + destination + "%0A" +
+
+        "यात्रा मिति: " + date + "%0A" +
+
+        "सन्देश: " + message;
+
+
+    const url =
+        "https://wa.me/919815914527?text="
+        + text;
+
+
+    window.open(url, "_blank");
+
+}
+
+</script><div id="goog-gt-tt" class="VIpgJd-yAWNEb-L7lbkb skiptranslate" style="display: none; border-radius: 12px; margin: 0 0 0 -23px; padding: 0; font-family: &#39;Google Sans&#39;, Arial, sans-serif;" data-id=""><div id="goog-gt-vt" class="VIpgJd-yAWNEb-hvhgNd"><div class="VIpgJd-yAWNEb-hvhgNd-Ud7fr"><img src="./Supa Deurali Tours and Travels_files/24px.svg" width="24" height="24" alt=""><div class=" VIpgJd-yAWNEb-hvhgNd-IuizWc-i3jM8c " dir="ltr">Original text</div></div><div class="VIpgJd-yAWNEb-hvhgNd-k77Iif"><div id="goog-gt-original-text" class="VIpgJd-yAWNEb-nVMfcd-fmcmS VIpgJd-yAWNEb-hvhgNd-axAV1"></div></div><div class="VIpgJd-yAWNEb-hvhgNd-N7Eqid ltr"><div class="VIpgJd-yAWNEb-hvhgNd-N7Eqid-B7I4Od ltr" dir="ltr"><div class="VIpgJd-yAWNEb-hvhgNd-UTujCb">Rate this translation</div><div class="VIpgJd-yAWNEb-hvhgNd-eO9mKe">Your feedback will be used to help improve Google Translate</div></div><div class="VIpgJd-yAWNEb-hvhgNd-xgov5 ltr"><button id="goog-gt-thumbUpButton" type="button" class="VIpgJd-yAWNEb-hvhgNd-bgm6sf" title="Good translation" aria-label="Good translation" aria-pressed="false"><span id="goog-gt-thumbUpIcon"><svg width="24" height="24" viewBox="0 0 24 24" focusable="false" class="VIpgJd-yAWNEb-hvhgNd-THI6Vb NMm5M"><path d="M21 7h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 0S7.08 6.85 7 7H2v13h16c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73V9c0-1.1-.9-2-2-2zM7 18H4V9h3v9zm14-7l-3 7H9V8l4.34-4.34L12 9h9v2z"></path></svg></span><span id="goog-gt-thumbUpIconFilled"><svg width="24" height="24" viewBox="0 0 24 24" focusable="false" class="VIpgJd-yAWNEb-hvhgNd-THI6Vb NMm5M"><path d="M21 7h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 0S7.08 6.85 7 7v13h11c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73V9c0-1.1-.9-2-2-2zM5 7H1v13h4V7z"></path></svg></span></button><button id="goog-gt-thumbDownButton" type="button" class="VIpgJd-yAWNEb-hvhgNd-bgm6sf" title="Poor translation" aria-label="Poor translation" aria-pressed="false"><span id="goog-gt-thumbDownIcon"><svg width="24" height="24" viewBox="0 0 24 24" focusable="false" class="VIpgJd-yAWNEb-hvhgNd-THI6Vb NMm5M"><path d="M3 17h6.31l-.95 4.57-.03.32c0 .41.17.79.44 1.06L9.83 24s7.09-6.85 7.17-7h5V4H6c-.83 0-1.54.5-1.84 1.22l-3.02 7.05c-.09.23-.14.47-.14.73v2c0 1.1.9 2 2 2zM17 6h3v9h-3V6zM3 13l3-7h9v10l-4.34 4.34L12 15H3v-2z"></path></svg></span><span id="goog-gt-thumbDownIconFilled"><svg width="24" height="24" viewBox="0 0 24 24" focusable="false" class="VIpgJd-yAWNEb-hvhgNd-THI6Vb NMm5M"><path d="M3 17h6.31l-.95 4.57-.03.32c0 .41.17.79.44 1.06L9.83 24s7.09-6.85 7.17-7V4H6c-.83 0-1.54.5-1.84 1.22l-3.02 7.05c-.09.23-.14.47-.14.73v2c0 1.1.9 2 2 2zm16 0h4V4h-4v13z"></path></svg></span></button></div></div><div id="goog-gt-votingHiddenPane" class="VIpgJd-yAWNEb-hvhgNd-aXYTce"><form id="goog-gt-votingForm" action="file://translate.googleapis.com/translate_voting?client=te_lib" method="post" target="votingFrame" class="VIpgJd-yAWNEb-hvhgNd-aXYTce"><input type="text" name="sl" id="goog-gt-votingInputSrcLang"><input type="text" name="tl" id="goog-gt-votingInputTrgLang"><input type="text" name="query" id="goog-gt-votingInputSrcText"><input type="text" name="gtrans" id="goog-gt-votingInputTrgText"><input type="text" name="vote" id="goog-gt-votingInputVote"></form><iframe name="votingFrame" frameborder="0" src="./Supa Deurali Tours and Travels_files/saved_resource.html"></iframe></div></div></div>
+
+
+
+
+</body></html>
